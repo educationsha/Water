@@ -1,24 +1,19 @@
 # Groundwater Chemistry Dataset Validator
 
-This utility validates a groundwater chemistry CSV against a documented set of expected fields and value constraints. It is being added as a separate utility within the existing Water repository; it is not a replacement for the repository's existing dataset or research materials.
+A groundwater chemistry CSV template and documentation for a validator utility from the uploaded groundwater-validator archive. This is an add-on to the existing Water repository, not a replacement for its existing dataset or research materials.
 
-## Files
+## Current files in this repository
 
-- `validate_groundwater.py` — validation script.
-- `groundwater_dataset_template.csv` — starter CSV template.
+- `groundwater_dataset_template.csv` — field and laboratory chemistry data template, with units row.
 
-## Usage
+## Source archive status
 
-```bash
-python validate_groundwater.py --help
-```
-
-Check the script's command-line help for supported input/output options before running it. Keep an untouched copy of the source dataset and validate a working copy.
+The uploaded ZIP also contains `validate_groundwater.py`, a standard-library-only validator. That Python source has not yet been committed in this repository, so the utility cannot currently be run from this checkout. The validator's intended checks cover required fields, ionic relationships, charge-balance error, derived hydrochemical indices, regional value ranges and dataset-level relationships. Consult the source script for exact implemented rules once it is transferred.
 
 ## Data quality
 
-Review missing values, units, allowable ranges, duplicate records and parameter naming before analysis. Chemical concentrations must be interpreted with their measurement units and sampling context. A successful schema/range check does not establish laboratory accuracy or regulatory compliance.
+Review missing values, units, allowable ranges, duplicate records and parameter naming before analysis. Chemical concentrations must be interpreted with measurement units and sampling context. A successful schema/range check does not establish laboratory accuracy or regulatory compliance.
 
 ## Provenance
 
-This tool is supplied as a groundwater-data validation utility. It does not include or claim to reproduce the full Water research dataset.
+This utility archive does not include or claim to reproduce the full Water research dataset.
